@@ -68,7 +68,7 @@ cp -fv ./resources/.xinitrc ~/.xinitrc
 cp -fv ./resources/statusbar.sh ~/statusbar.sh
 cp -fv ./resources/wallpaper.png ~/wallpaper.png
 cp -fv ./resources/JetBrainsMonoNerdFont-Regular.ttf ~/.local/share/fonts/JetBrainsMonoNerdFont-Regular.ttf
-sudo cp -fv ./dmenu_drun /usr/local/bin
+sudo cp -fv ./resources/dmenu_drun /usr/local/bin
 sudo chmod -R 755 ~/.cache
 sudo chmod +x ~/statusbar.sh
 sudo chmod +x /usr/local/bin/dmenu_drun
