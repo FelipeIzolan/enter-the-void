@@ -8,4 +8,5 @@ config.h
 
 xorg/suckless/st-*/st
 xorg/suckless/dwm-*/dwm
-
+xorg/suckless/dmenu-*/dmenu
+xorg/suckless/dmenu-*/stest
