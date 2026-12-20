@@ -1,6 +1,5 @@
 # enter-the-void (xorg)
 
-
 ## DWM patches
 
 - [vanitygaps](https://dwm.suckless.org/patches/vanitygaps/)
