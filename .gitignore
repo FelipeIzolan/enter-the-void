@@ -1,0 +1,8 @@
+*.o
+st-*.tar.gz
+dwm-*.tar.gz
+dmenu-*.tar.gz
+config.h
+
+xorg/suckless/dwm-*/dwm
+
